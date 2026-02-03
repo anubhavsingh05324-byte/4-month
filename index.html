@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 Months With You ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  overflow-x:hidden;
+  color:#fff;
+}
+
+/* Sections with different romantic backgrounds */
+section{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px 20px;
+}
+
+.bg1{background:linear-gradient(135deg,#141E30,#243B55);}
+.bg2{background:linear-gradient(135deg,#41295a,#2F0743);}
+.bg3{background:linear-gradient(135deg,#232526,#414345);}
+.bg4{background:linear-gradient(135deg,#1f4037,#99f2c8);}
+.bg5{background:linear-gradient(135deg,#3a1c71,#d76d77,#ffaf7b);}
+
+/* Fade animation */
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s ease;
+}
+.show{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* Teddy */
+#teddy{
+  font-size:120px;
+  margin-bottom:15px;
+  animation:pulse 1.6s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.08)}
+  100%{transform:scale(1)}
+}
+
+/* Button */
+.btn{
+  margin-top:20px;
+  padding:12px 30px;
+  background:#fff;
+  color:#b5179e;
+  border-radius:30px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:.3s;
+}
+.btn:hover{
+  transform:scale(1.07);
+}
+
+/* Letter popup */
+#overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  z-index:10;
+}
+#letterBox{
+  background:#fff;
+  color:#444;
+  padding:25px;
+  max-width:360px;
+  border-radius:20px;
+  animation:pop .8s ease;
+}
+@keyframes pop{
+  from{transform:scale(0)}
+  to{transform:scale(1)}
+}
+#letterBox p{
+  line-height:1.6;
+}
+.close{
+  margin-top:15px;
+  color:#b5179e;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* Floating elements */
+.float{
+  position:fixed;
+  bottom:-30px;
+  animation:floatUp linear forwards;
+  opacity:.8;
+}
+@keyframes floatUp{
+  to{
+    transform:translateY(-120vh) rotate(360deg);
+    opacity:0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="bg1">
+  <h1 class="fade show">✨ Happy 4 Months ✨</h1>
+  <p class="fade show">Four months ago, our story quietly began. And we are here 🫠. apke wo nazre 😒 isme imagine karta hu to app itti pyari lagte hai 🤌 man karta hai ek baar app pass me hoti to apke chicks pakad ke itta pyaar karta 😘😘😘 ki apke rasmalai ka to pata nahi lekin mere rasgullo ka ras puri tareeke se nikal leta 😉😸 </p>
+</section>
+
+<section class="bg2">
+  <div id="teddy">🧸</div>
+  <p class="fade">i want to treat you like my princess , my sweet little small princess 🫠🤌😘 , apke liye wo sab karna cahta hu jiske app hakdaar hai , jo mai kar saku or na kar saku sab karna cahta hu apke liye 🤌🥲. I want to be your that type of hubby who is bestest best , i want to make you happy first , you say na ki app kyu pareshan hote hai app kyu itta sochte hai ... ajj apko batata hu because i dont want to loose you i want you in my entire life as my wifeyyy and my baccho ki mummy ,,, or ha log kahte hai na har kamiyaab insaan ke peeche ek aurat ka hath hota hai i want to make that aurat you ... i proudly want to say she is my girl who support in my failiur in my downfall , 🤌😘 aur puchan ho to apne hubby ko sampark kare 🤣🤣.</p>
+</section>
+
+<section class="bg3">
+  <h2 class="fade">Our Journey 🌙</h2>
+  <p class="fade">Month 1 – Curiosity & smiles</p>
+  <p class="fade">Month 2 – Comfort & care</p>
+  <p class="fade">Month 3 – Trust & attachment</p>
+  <p class="fade">Month 4 – Love & home .... ooooooo devi 😸 yaha khatam nahi hua hai abhi to iss 4 month se apko 1200 months nikalne hai or haaa pehle mai marunga 😗😁 are abb apni wifeuu ko khus rakhne ka promise kiya hu to ..... abb dekhna padega na ki meri wifey kaha aram se rahengi .... swar me bhi apke liye kuch aram karne ki jagah banani padegi ki nahi pata nahi ham do budhe dhudhiya kya karengi 😁🤣 so i want to die in my 80s or 90s and you meri ardhangini apko jo bhi ho jaye 100 compelete karna hai aise nahi janna hai 😂 abb baccho ke papa unki mummy ko dekhte dekhte nipat liye kitti katil to lagti hi hai hi 🤣🤣 then we meet after death waha bhi to yamraaj ki firki leni hai 🤣😂 kaha jayega agar jyada gusse me honge yamraaj to ki lagta hai apni patni se lad ke atta hai 🤣🤣</p>
+</section>
+
+<section class="bg4">
+  <h2 class="fade">A Letter For You 🌚👉👈 💌</h2>
+  <div class="btn fade" onclick="openLetter()">OPEN LETTER 💌 </div>
+</section>
+
+<section class="bg5">
+  <h1 class="fade">Thank You For These 4 Months ❤️</h1>
+  <p class="fade">And I still choose you — today, tomorrow, always , forever ..... becuase i want to be your last .... i came late in your life but want to permanent in your life .... abhi kya kya karna baki hai 😁😏 fir se gandi baat soch rahe kabhi to pyaar me raha kariye 🤣🤣 abhi bahut kuch me apke sath .... bahut jagah ghoomna hai world tour ....... ✈️ lets goooooooooooooooooooooooooooooo for bee in my life for only enjoyment emotinal and cry baby ko to mai samjhaal hi lagaunga apni chalti firti pricess to dekhna padega kai kho na jaye 🤣🤣 </p>
+</section>
+
+<!-- Letter -->
+<div id="overlay">
+  <div id="letterBox">
+    <p>
+      har wakt app wahi kyu sochte hai 🤌👉👈🥲 abb apni anniversery me bhi yahi sochunga to hawasi na ghosit kar de log ... or mai akele hi kyu karu aisi baate 🌚👉👈 apka bhi farz banta hai ki nahi . or kya laga dark emoji lagaunga to wo wale pyaar ki baate karunga 🥲 , Sahi samjhte hai 😉😋😚 abb apni wifeyy se nahi karunga to kisse karunga 😋😚 lekin abhi topic nahi hai 😁 bach gaye wiefuuuuuu nahi to paseena paseena kar deta , fir kahte baccha chodiye na app bhi na kahi bhi suru ho jaye hai 👉👈 abb app meri shirt pehan kar mujhe disturb karenge to abb disturb to hona hi padega na.. warna hubby samaaj ka naak kat jayega 🤣or suru kiye hai to 🤌 khatam bhi kar hi dene dijiye . ham bhi aye naughty ban ke bas  fir kya pata 😚 kuch bhi ho sakta hai😋 bahut imagine kar liye app gandi baat 🤣🤣 main and important . I LOVE YOU SOOO MUCHHHHH MY MRS WIEFUUUUUUUUUU💞💞💞💞 and this is from my ishq , mohabbat , 😏😏 kuch kami lag rahi kya 🤣🤣 are wo bhi pyaar karenge dono pyaar hoga 😁😁
+    </p>
+    <div class="close" onclick="closeLetter()">Close ✨</div>
+  </div>
+</div>
+
+<script>
+// Scroll reveal
+const fades=document.querySelectorAll('.fade');
+function reveal(){
+  fades.forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight - 60){
+      el.classList.add('show');
+    }
+  });
+}
+window.addEventListener('scroll',reveal);
+reveal();
+
+// Mixed floating animations
+const symbols=["✨","🌸","💫","⭐","💞","💌","🤍💛","😘😗😙😽💋😚"];
+setInterval(()=>{
+  const el=document.createElement('div');
+  el.className='float';
+  el.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=16+Math.random()*20+'px';
+  el.style.animationDuration=5+Math.random()*4+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),9000);
+},700);
+
+// Letter functions
+function openLetter(){
+  document.getElementById('overlay').style.display='flex';
+}
+function closeLetter(){
+  document.getElementById('overlay').style.display='none';
+}
+</script>
+
+</body>
+</html>
